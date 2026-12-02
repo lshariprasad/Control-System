@@ -96,3 +96,8 @@ If you want to update or add more experiments (lead/lag compensators, PID, etc.)
 
 ls_hariprasad
 SCILAB Implementation – Control Systems Lab
+
+
+## Validation status
+
+The repository QA workflow checks that the README, Scilab source files and local Markdown links are present and consistent. It does **not** execute Scilab/Xcos or verify numerical outputs. Reproduce each experiment with the stated Scilab version and record inputs, outputs and any toolbox requirements before relying on a result.
